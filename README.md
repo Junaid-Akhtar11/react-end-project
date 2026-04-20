@@ -1,16 +1,34 @@
-# React + Vite
+# Residue Project
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A production-ready React application built with **Vite**, **Tailwind CSS**, and **Firebase**. This project implements a secure authentication flow with protected routing and centralized state management.
 
-Currently, two official plugins are available:
+## 🚀 Live Deployment
+- **Production URL:** [https://react-end-project.vercel.app/](https://react-end-project.vercel.app/)
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🛠️ Technical Stack
+- **Frontend:** React (Vite)
+- **Styling:** Tailwind CSS + PostCSS
+- **Backend/Auth:** Firebase
+- **State Management:** React Context API (`AuthContext`)
+- **Routing:** React Router DOM
 
-## React Compiler
+## 📂 Project Structure
+- `src/components`: Reusable UI elements like `Navbar` and `ProtectedRoute`.
+- `src/context`: Authentication state management.
+- `src/pages`: Main views (`Home`, `Dashboard`, `Login`, `Signup`).
+- `src/services`: Firebase configuration and initialization.
+- `src/hooks`: Custom React hooks for modular logic.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Key Features
+- **Firebase Auth:** Complete Signup and Login logic.
+- **Protected Routes:** Unauthorized users are automatically redirected from the Dashboard to the Login page.
+- **Persistent Sessions:** The `AuthContext` ensures the user remains logged in across page refreshes.
+- **Responsive Design:** Fully mobile-responsive layout built with Tailwind utility classes.
 
-## Expanding the ESLint configuration
+## ⚙️ Development Setup
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+1. **Clone and Install:**
+   ```bash
+   git clone [https://github.com/Junaid-Akhtar11/react-end-project.git](https://github.com/Junaid-Akhtar11/react-end-project.git)
+   cd react-end-project
+   npm install
